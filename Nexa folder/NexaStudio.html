@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Nexa Studio</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #000;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background-color: #111;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #f4c10f;
+        }
+
+        section {
+            padding: 40px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .about, .services, .contact {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+        }
+
+        .services ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .services li {
+            padding: 10px 0;
+            border-bottom: 1px solid #ddd;
+        }
+
+        /* Gallery */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        /* Form */
+        form input, form select, form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        form button {
+            background-color: #000;
+            color: white;
+            padding: 10px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        form button:hover {
+            background-color: #f4c10f;
+            color: black;
+        }
+
+        footer {
+            background-color: #000;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Nexa Studio</h1>
+        <p>Capturing moments, creating memories</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+        <div class="about">
+            <h2>About Our Studio</h2>
+            <p>
+                Nexa Photography Studio specializes in professional photography services including
+                weddings, portraits, events, fashion, and commercial shoots. With a creative team and
+                modern equipment, we turn your special moments into timeless photographs.
+            </p>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="services">
+            <h2>Our Services</h2>
+            <ul>
+                <li>Wedding Photography</li>
+                <li>Portrait & Studio Shoots</li>
+                <li>Event Photography</li>
+                <li>Fashion & Modeling Shoots</li>
+                <li>Product & Commercial Photography</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <h2>Photo Gallery</h2>
+        <div class="gallery">
+            <img src="image 1.jpeg" alt="Photo 1">
+            <img src="image 2.jpeg" alt="Photo 2">
+            <img src="image 3.jpeg" alt="Photo 3">
+            <img src="couple shoot 1.jpeg" alt="Photo 4">
+            <img src="couple shoot 2.jpeg" alt="Photo 5">
+            <img src="couple shoot 3.jpeg" alt="Photo 6">
+            <img src="maternity 1.jpeg" alt="Photo 7">
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="contact">
+            <h2>Contact & Booking</h2>
+
+            <p><strong>Address:</strong> 2/220, Ramchand, Kotagiri</p>
+            <p><strong>Phone:</strong> +91 9345852369</p>
+            <p><strong>Email:</strong> nexastudio@email.com</p>
+
+            <h3 style="text-align:center; margin-top:30px;">Book Your Slot</h3>
+
+            <form>
+                <p>
+                    <input type="text" placeholder="Your Name" required>
+                </p>
+
+                <p>
+                    <input type="email" placeholder="Your Email" required>
+                </p>
+
+                <p>
+                    <input type="tel" placeholder="Phone Number" required>
+                </p>
+
+                <p>
+                    <select required>
+                        <option value="">Select Event Type</option>
+                        <option>Wedding</option>
+                        <option>Pre-Wedding</option>
+                        <option>Birthday</option>
+                        <option>Engagement</option>
+                        <option>Portrait Shoot</option>
+                        <option>Product Shoot</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label>Event Date:</label><br>
+                    <input type="date" required>
+                </p>
+
+                <p>
+                    <label>Preferred Time Slot:</label><br>
+                    <select required>
+                        <option value="">Select Time Slot</option>
+                        <option>Morning (9 AM – 12 PM)</option>
+                        <option>Afternoon (12 PM – 4 PM)</option>
+                        <option>Evening (4 PM – 8 PM)</option>
+                    </select>
+                </p>
+
+                <p>
+                    <textarea placeholder="Additional Message" rows="4"></textarea>
+                </p>
+
+                <p style="text-align:center;">
+                    <button type="submit">Book Now</button>
+                </p>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Nexa Studio. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
